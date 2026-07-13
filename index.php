@@ -66,7 +66,7 @@ kali.
 
 <div class="container">
 
-<div class="card">
+<div class="yosh">
 
 <img src="Gambar/valorant.jpeg" alt="Valorant">
 
@@ -80,7 +80,7 @@ kali.
 
 </div>
 
-<div class="card">
+<div class="yosh">
 
 <img src="Gambar/mlbb.png" alt="Mobile Legends">
 
@@ -94,7 +94,7 @@ kali.
 
 </div>
 
-<div class="card">
+<div class="yosh">
 
 <img src="Gambar/pubg.webp" alt="PUBG Mobile">
 
